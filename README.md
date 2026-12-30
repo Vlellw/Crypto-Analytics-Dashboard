@@ -1,4 +1,4 @@
-# Money & Crypto Portal
+# Crypto Analytics Dashboard
 
 An interactive web application for tracking cryptocurrency market trends, comparing live and historical pricing data, visualizing market capitalization, and calculating personal crypto portfolio performance.
 
